@@ -1,0 +1,42 @@
+.receive-component {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.qr-section {
+  margin-bottom: 20px;
+}
+
+.address-section {
+  width: 100%;
+  max-width: 500px;
+}
+
+.address-section label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.address-input-container {
+  display: flex;
+  gap: 10px;
+}
+
+.address-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.copy-button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

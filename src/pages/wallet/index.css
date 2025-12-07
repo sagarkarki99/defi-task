@@ -1,0 +1,50 @@
+
+
+
+.wallet-top-section {
+  background-color: white;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  padding: 40px;
+}
+
+.wallet-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.action-card {
+  flex: 1;
+  max-width: 300px;
+  padding: 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.wallet-content {
+  border-top: 1px solid #e9ecef;
+  padding-top: 30px;
+}
+
+.wallet-bottom-section {
+  background-color: white;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.transactions-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.transactions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
